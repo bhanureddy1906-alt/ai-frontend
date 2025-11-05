@@ -1,0 +1,27 @@
+/* App.css */
+
+/* Full page background style */
+.app-container {
+  min-height: 100vh; /* Full viewport height */
+  background-color: #f5f5f5; /* Default light gray background */
+  background-image: url('https://i.pinimg.com/236x/ba/44/61/ba4461cd9b8b1d46dad3355329c8cfe1.jpg'); /* Change this path to your image */
+  background-size: cover; /* Cover entire area */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent repeating */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional overlay if you want to darken/lighten the background */
+.app-overlay {
+  background-color: rgba(0, 0, 0, 0.4); /* semi-transparent black */
+  width: 100%;
+  height: 100%;
+}
+
+/* Example content styling */
+.app-content {
+  flex: 1;
+  padding: 20px;
+  color: white; /* Default text color for dark backgrounds */
+}
