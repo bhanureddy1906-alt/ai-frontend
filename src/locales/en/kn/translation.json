@@ -1,0 +1,112 @@
+{
+  "home": "ಮುಖಪುಟ",
+  "weather": "ಹವಾಮಾನ ಭವಿಷ್ಯವಾಣಿ",
+  "cropSuggestion": "ಬೆಳೆ ಸಲಹೆ",
+  "marketPrice": "ಮಾರ್ಕೆಟ್ ಬೆಲೆ",
+  "welcome to AI Solutions for Farmers": "ಕೃಷಿಕರಿಗಾಗಿ AI ಪರಿಹಾರಗಳಿಗೆ ಸ್ವಾಗತ",
+
+  "Select your city": "ನಿಮ್ಮ ನಗರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "Choose city": "ನಗರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "Select your village/taluk": "ನಿಮ್ಮ ಗ್ರಾಮ/ತಾಲೂಕನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "Choose village/taluk": "ಗ್ರಾಮ ಅಥವಾ ತಾಲೂಕನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "Show forecast": "ಹವಾಮಾನ ವರದಿ ತೋರಿಸಿ",
+  "Next 4 days forecast": "ಮುಂದಿನ 4 ದಿನಗಳ ಹವಾಮಾನ ವರದಿ",
+
+  "Rain": "ಮಳೆ",
+  "Cloudy": "ಮೋಡ ಕವರಿ",
+  "Sunny": "ಬೆಳ್ಳಿಗೆ",
+  "Thunderstorm": "ಕಿಡಿಗೇಡಿತೋಪಾನ",
+
+  "Need Help?": "ಸಹಾಯ ಬೇಕೇ?",
+  "If you do not understand the prediction or want to talk to an expert, call our help desk below:":
+    "ನೀವು ಭವಿಷ್ಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಆಗದೆ ಇದ್ದರೆ ಅಥವಾ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸಿದರೆ, ಕೆಳಗಿನ ಸಹಾಯ ಡೆಸ್ಕ್ ಸಂಖ್ಯೆಗೆ ಕರೆಮಾಡಿ:",
+  "You can also ask for advice at your local Raitha Samparka Kendra.":
+    "ನೀವು ನಿಮ್ಮ ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿಯೂ ಸಲಹೆ ಪಡೆಯಬಹುದು.",
+
+  "Rainfall Statistics": "ಮಳೆಯ ಪ್ರಮಾಣದ ವಿವರಗಳು",
+  "July: 350mm": "ಜುಲೈ: 350ಮಿ.ಮೀ",
+  "August: 400mm": "ಆಗಸ್ಟ್: 400ಮಿ.ಮೀ",
+  "September: 275mm": "ಸೆಪ್ಟೆಂಬರ್: 275ಮಿ.ಮೀ",
+
+  "Weather Safety Tips": "ಹವಾಮಾನ ಸುರಕ್ಷತಾ ಸಲಹೆಗಳು",
+  "Avoid spraying pesticides before rain.": "ಮಳೆಯ ಮೊದಲು ರಾಸಾಯನಿಕ ಹೋಳಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+  "Water your crops early morning or late evening.": "ಬೆಳೆಗಳಿಗೆ ಬೇಗ ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ನೀರಾವರಿ ಮಾಡಿ.",
+  "Be cautious of floods near river banks.": "ನದೀರಡಿಗಳ ಬಳಿ ಪ್ರವಾಹದ ಅಪಾಯದಿಂದ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ.",
+
+  "Regional Climate Risks": "ಪ್ರಾದೇಶಿಕ ಹವಾಮಾನ ಅಪಾಯಗಳು",
+  "Recent drought warnings for northeastern taluks.": "ಉತ್ತರ ಪೂರ್ವ ತಾಲ್ಲೂಕುಗಳಿಗೆ ಇತ್ತೀಚಿನ ಬರದ ಎಚ್ಚರಿಕೆ.",
+  "High chance of hailstorms in southern villages.": "ದಕ್ಷಿಣ ಗ್ರಾಮಗಳಲ್ಲಿ ಹಿಮಕಣಗಳ ಸಂಭವ ಹೆಚ್ಚಿದೆ.",
+
+  "app_title": "🌾 ರೈತಮಾರ್ಗ - ಬೆಳೆ ಶಿಫಾರಸು",
+  "app_subtitle": "ಕರ್ನಾಟಕ ರೈತರಿಗೆ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಆಧಾರಿತ ಕೃಷಿ ಸಲಹೆ",
+
+  "region_label": "ಪ್ರದೇಶ",
+  "temperature_label": "ತಾಪಮಾನ",
+  "humidity_label": "ಆದ್ರತೆ",
+  "rainfall_label": "ಮಳೆಯ ಪ್ರಮಾಣ",
+
+  "loading_forecast": "ಹವಾಮಾನ ಮಾಹಿತಿ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+  "fetching_temperature": "ಪ್ರತ್ಯಕ್ಷ ತಾಪಮಾನ ಪಡೆಯಲಾಗುತ್ತಿದೆ...",
+  "fetching_humidity": "ಪ್ರತ್ಯಕ್ಷ ಆದ್ರತೆ ಪಡೆಯಲಾಗುತ್ತಿದೆ...",
+  "fetching_rainfall": "ಪ್ರತ್ಯಕ್ಷ ಮಳೆಯ ಪ್ರಮಾಣ ಪಡೆಯಲಾಗುತ್ತಿದೆ...",
+  "live_forecast_loaded": "ಲೈವ್ ಹವಾಮಾನ ಮಾಹಿತಿ ಲೋಡ್ ಆಗಿದೆ",
+  "waiting_forecast": "ಲೈವ್ ಹವಾಮಾನ ಮಾಹಿತಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ...",
+
+  "loading_recommendations": "ಬೆಳೆ ಶಿಫಾರಸುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+  "recommended_crops_for": "{{season}}ಗಾಗಿ ಶಿಫಾರಸು ಮಾಡಿದ ಬೆಳೆಗಳು",
+  "no_results_message": "ಫಲಿತಾಂಶಗಳಿಗಾಗಿ \"Get Crop Recommendations\" ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ",
+
+  "view_details": "ವಿವರಗಳನ್ನು ನೋಡಿ",
+
+  "modal_rank": "ರಾಂಕ್",
+  "modal_model_score": "ಮಾದರಿ ಅಂಕ",
+  "modal_area": "ವಿಸ್ತೀರ್ಣ",
+  "modal_yield": "ಉತ್ಪಾದನೆ",
+  "modal_rainfall_range": "ಮಳೆಯ ಶ್ರೇಣಿ",
+  "modal_temperature_range": "ತಾಪಮಾನ ಶ್ರೇಣಿ",
+  "modal_soil_match": "ಮಣ್ಣಿನ ಹೊಂದಾಣಿಕೆ",
+
+  "select_location_title": "ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "auto_detected_district": "ಸ್ವಯಂ ಪತ್ತೆಯಾದ ಜಿಲ್ಲೆ",
+  "select_region": "ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "select_district": "ಜಿಲ್ಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "select_season": "ಋತುವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "soil_climate_parameters": "ಮಣ್ಣು ಮತ್ತು ಹವಾಮಾನ ಮಾನಗಳು",
+  "nitrogen_label": "ನೈಟ್ರೋಜನ್ (ಮಿಗ್ರಾಂ/ಕೆಜಿ)",
+  "phosphorus_label": "ಫಾಸ್ಫರಸ್ (ಮಿಗ್ರಾಂ/ಕೆಜಿ)",
+  "potassium_label": "ಪೋಟ್ಯಾಸಿಯಂ (ಮಿಗ್ರಾಂ/ಕೆಜಿ)",
+  "ph_level_label": "pH ಮಟ್ಟ",
+  "temperature_label_full": "ತಾಪಮಾನ (°C)",
+  "rainfall_label_full": "ಮಳೆಯ ಪ್ರಮಾಣ (ಮಿಮೀ)",
+  "humidity_label_full": "ಆದ್ರತೆ (%)",
+  "soil_moisture_label": "ಮಣ್ಣಿನ ತೇವಾಂಶ",
+  "get_crop_recommendations": "ಬೆಳೆ ಶಿಫಾರಸುಗಳನ್ನು ಪಡೆಯಿರಿ"
+
+  ,
+  "all_regions_option": "-- ಎಲ್ಲಾ ಪ್ರದೇಶಗಳು --",
+  "select_region_label": "ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+  "select_district_placeholder": "-- ಜಿಲ್ಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ --",
+  "soil_moisture_low": "ಕಡಿಮೆ",
+  "soil_moisture_medium": "ಮಧ್ಯಮ",
+  "soil_moisture_high": "ಹೆಚ್ಚು",
+
+  "region_east_karnataka": "ಪೂರ್ವ ಕರ್ನಾಟಕ",
+  "region_east_central_karnataka": "ಪೂರ್ವ-ಮಧ್ಯ ಕರ್ನಾಟಕ",
+  "region_north_karnataka": "ಉತ್ತರ ಕರ್ನಾಟಕ",
+  "region_south_central_karnataka": "ದಕ್ಷಿಣ-ಮಧ್ಯ ಕರ್ನಾಟಕ",
+  "region_southern_karnataka": "ದಕ್ಷಿಣ ಕರ್ನಾಟಕ"
+  ,
+  "season_kharif": "ಮುಂಗಾರು",
+  "season_rabi": "ಚಳಿಗಾಲ",
+  "season_summer": "ಬೇಸಿಗೆ",
+  "season_kharif_months": "ಜೂನ್–ಅಕ್ಟೋ",
+  "season_rabi_months": "ಅಕ್ಟೋ–ಮಾರ್ಚ್",
+  "season_summer_months": "ಮಾರ್ಚ್–ಮೇ"
+  ,
+  "use_gps_button": "ಜಿಪಿಎಸ್ ಬಳಸಿ",
+  "getting_location": "ಸ್ಥಳವನ್ನು ಪಡೆಯಲಾಗುತ್ತಿದೆ...",
+  "geolocation_not_supported": "ಜಿಯೋಲೋಕೇಶನ್ ಬೆಂಬಲವಿಲ್ಲ",
+  "gps_error": "GPS ದೋಷ: {{message}}"
+
+
+}

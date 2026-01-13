@@ -1,0 +1,112 @@
+{
+  "home": "Home",
+  "weather": "Weather Forecast",
+  "cropSuggestion": "Crop Suggestions",
+  "marketPrice": "Market Price",
+  "welcome to AI Solutions for Farmers": "Welcome to AI solutions for farmers",
+
+  "Select your city": "Select your city",
+  "Choose city": "Choose city",
+  "Select your village/taluk": "Select your village/taluk",
+  "Choose village/taluk": "Choose village/taluk",
+  "Show forecast": "Show forecast",
+  "Next 4 days forecast": "Next 4 days forecast",
+
+  "Rain": "Rain",
+  "Cloudy": "Cloudy",
+  "Sunny": "Sunny",
+  "Thunderstorm": "Thunderstorm",
+
+  "Need Help?": "Need Help?",
+  "If you do not understand the prediction or want to talk to an expert, call our help desk below:":
+    "If you do not understand the prediction or want to talk to an expert, call our help desk below:",
+  "You can also ask for advice at your local Raitha Samparka Kendra.":
+    "You can also ask for advice at your local Raitha Samparka Kendra.",
+
+  "Rainfall Statistics": "Rainfall Statistics",
+  "July: 350mm": "July: 350mm",
+  "August: 400mm": "August: 400mm",
+  "September: 275mm": "September: 275mm",
+
+  "Weather Safety Tips": "Weather Safety Tips",
+  "Avoid spraying pesticides before rain.": "Avoid spraying pesticides before rain.",
+  "Water your crops early morning or late evening.": "Water your crops early morning or late evening.",
+  "Be cautious of floods near river banks.": "Be cautious of floods near river banks.",
+
+  "Regional Climate Risks": "Regional Climate Risks",
+  "Recent drought warnings for northeastern taluks.": "Recent drought warnings for northeastern taluks.",
+  "High chance of hailstorms in southern villages.": "High chance of hailstorms in southern villages.",
+
+  "app_title": "🌾 RaithaMarga - Crop Recommendation",
+  "app_subtitle": "AI-powered agricultural advisory for Karnataka farmers",
+
+  "region_label": "Region",
+  "temperature_label": "Temp",
+  "humidity_label": "Humidity",
+  "rainfall_label": "Rainfall",
+
+  "loading_forecast": "Loading forecast...",
+  "fetching_temperature": "Fetching live temperature...",
+  "fetching_humidity": "Fetching live humidity...",
+  "fetching_rainfall": "Fetching live rainfall...",
+  "live_forecast_loaded": "Live forecast loaded",
+  "waiting_forecast": "Waiting for live forecast...",
+
+  "loading_recommendations": "Loading recommendations...",
+  "recommended_crops_for": "Recommended Crops for {{season}}",
+  "no_results_message": "Click \"Get Crop Recommendations\" to see results",
+
+  "view_details": "View Details",
+
+  "modal_rank": "Rank",
+  "modal_model_score": "Model score",
+  "modal_area": "Area",
+  "modal_yield": "Yield",
+  "modal_rainfall_range": "Rainfall",
+  "modal_temperature_range": "Temperature",
+  "modal_soil_match": "Soil match",
+
+  "select_location_title": "Select Your Location",
+  "auto_detected_district": "Auto-detected district",
+  "select_region": "Select Region",
+  "select_district": "Select District",
+  "select_season": "Select Season",
+  "soil_climate_parameters": "Soil & Climate Parameters",
+  "nitrogen_label": "Nitrogen (mg/kg)",
+  "phosphorus_label": "Phosphorus (mg/kg)",
+  "potassium_label": "Potassium (mg/kg)",
+  "ph_level_label": "pH Level",
+  "temperature_label_full": "Temperature (°C)",
+  "rainfall_label_full": "Rainfall (mm)",
+  "humidity_label_full": "Humidity (%)",
+  "soil_moisture_label": "Soil Moisture",
+  "get_crop_recommendations": "Get Crop Recommendations"
+  ,
+  "all_regions_option": "-- All Regions --",
+  "select_region_label": "Select Region",
+  "select_district_placeholder": "-- Select District --",
+  "soil_moisture_low": "Low",
+  "soil_moisture_medium": "Medium",
+  "soil_moisture_high": "High",
+
+  "region_east_karnataka": "East Karnataka",
+  "region_east_central_karnataka": "East-Central Karnataka",
+  "region_north_karnataka": "North Karnataka",
+  "region_south_central_karnataka": "South-Central Karnataka",
+  "region_southern_karnataka": "Southern Karnataka"
+  ,
+  "season_kharif": "Kharif",
+  "season_rabi": "Rabi",
+  "season_summer": "Summer",
+  "season_kharif_months": "Jun–Oct",
+  "season_rabi_months": "Oct–Mar",
+  "season_summer_months": "Mar–May"
+  ,
+  "use_gps_button": "Use GPS",
+  "getting_location": "Getting Location...",
+  "geolocation_not_supported": "Geolocation not supported",
+  "gps_error": "GPS Error: {{message}}"
+
+
+
+}
